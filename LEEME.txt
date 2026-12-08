@@ -1,0 +1,30 @@
+GYMTRACKER PWA — versión inicial
+
+CONTENIDO
+- index.html: aplicación completa.
+- manifest.webmanifest: configuración instalable.
+- sw.js: caché offline.
+- icon.svg: icono.
+
+INSTALACIÓN
+1. Sube el contenido de esta carpeta a un hosting estático con HTTPS (por ejemplo, GitHub Pages, Netlify o Cloudflare Pages).
+2. Abre la URL HTTPS en Safari en el iPhone.
+3. Pulsa Compartir > Añadir a pantalla de inicio.
+4. Abre GymTracker desde el icono.
+
+DATOS
+Los entrenamientos se guardan en localStorage del navegador/dispositivo. Usa Datos > Exportar copia JSON con regularidad. Esta versión no tiene cuenta ni sincronización en la nube. Si borras los datos del navegador o cambias de dispositivo, importa antes una copia JSON.
+
+FUNCIONES
+- Catálogo inicial de ejercicios por grupo muscular.
+- Añadir ejercicios a la sesión.
+- Mostrar únicamente el registro de la última sesión de cada ejercicio.
+- Guardar series, peso, repeticiones y RPE opcional.
+- Historial completo y exportación/importación.
+- Recomendación básica según grupos entrenados recientemente.
+
+LIMITACIONES
+- Catálogo inicial amplio, pero no literalmente todos los ejercicios existentes.
+- No incluye fotos específicas por ejercicio todavía.
+- Recomendación de rutina heurística, no sustituye criterio profesional.
+- No sincroniza entre dispositivos ni tiene backend.
